@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+voix/
+*.wav
+.voix_tmp.wav
+.jarvis_voix.wav
+todo.txt

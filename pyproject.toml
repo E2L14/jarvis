@@ -1,0 +1,25 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ddgs>=9.16.1",
+    "faster-whisper>=1.2.1",
+    "feedparser>=6.0.14",
+    "piper-tts>=1.8.0",
+    "requests>=2.34.2",
+    "setuptools>=84.2.1",
+    "webrtcvad-wheels>=2.0.14.post1",
+]
+
+[project.scripts]
+jarvis = "jarvis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
