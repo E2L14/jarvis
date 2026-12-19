@@ -1,16 +1,16 @@
-# 🤖 JARVIS — Assistant vocal local
+#  JARVIS — Assistant vocal local
 
 Assistant personnel vocal **100 % local**, inspiré de JARVIS (Iron Man).
 Il écoute, comprend, cherche sur le web et répond à la voix — sans cloud, sans abonnement.
 
 ## Fonctionnalités
 
-- 🎤 **Reconnaissance vocale** locale (Whisper) avec détection de fin de parole (VAD)
-- 🧠 **Cerveau conversationnel** via un LLM local (Ollama / Qwen 2.5)
-- 🌐 **Recherche web en direct** (DuckDuckGo) pour les questions d'actualité
-- 🔊 **Synthèse vocale** naturelle et locale (Piper)
-- 🌤️ **Données réelles** : météo, actualités cyber (flux RSS)
-- 📋 **Briefing matinal** (`brief.py`)
+- **Reconnaissance vocale** locale (Whisper) avec détection de fin de parole (VAD)
+- **Cerveau conversationnel** via un LLM local (Ollama / Qwen 2.5)
+- **Recherche web en direct** (DuckDuckGo) pour les questions d'actualité
+- **Synthèse vocale** naturelle et locale (Piper)
+- **Données réelles** : météo, actualités cyber (flux RSS)
+- **Briefing matinal** (`brief.py`)
 
 ## Architecture
 
